@@ -1,5 +1,5 @@
 pull_request_rules:
-  - name: copy docs fixes to the release branch
+  - name: copy docs fixes to dev
     conditions:
       - base = main
       - files ~= ^docs/
@@ -7,4 +7,4 @@ pull_request_rules:
     actions:
       copy:
         branches:
-          - release
+          - dev
